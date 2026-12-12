@@ -1,6 +1,6 @@
 # İlkVakit masaüstü sürümleri
 
-Public masaüstü dağıtım deposu. Kaynak kodu ve Raspberry Pi sürümleri burada tutulmaz.
+Public masaüstü dağıtım deposu.
 
 ## İndir
 
